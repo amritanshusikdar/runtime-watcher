@@ -8,7 +8,7 @@ runs:
   using: composite
   steps:
     - name: Install yq
-      uses: kyma-project/lifecycle-manager/.github/actions/install-yq@3cae123f3b77a526edbc0cca5eae75197dd4a3a2 # main
+      uses: kyma-project/lifecycle-manager/.github/actions/install-yq@c43ddfc7b53ef1391a2d8d3a6180a8e49a7c4f4c # main
       with:
         yq_version: 4.45.1
     - name: Define variables
